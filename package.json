@@ -1,0 +1,28 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/biltongza/advent-of-code-2026#readme",
+  "bugs": {
+    "url": "https://github.com/biltongza/advent-of-code-2026/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/biltongza/advent-of-code-2026.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node src/index.ts",
+    "start:dev": "node --watch src/index.ts"
+  },
+  "dependencies": {
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1"
+  }
+}
