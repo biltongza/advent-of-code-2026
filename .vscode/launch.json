@@ -7,7 +7,7 @@
     {
       "name": "Launch via NPM",
       "request": "launch",
-      "runtimeArgs": ["run-script", "start:dev", "2"],
+      "runtimeArgs": ["run-script", "start:dev", "3"],
       "runtimeExecutable": "npm",
       "skipFiles": ["<node_internals>/**"],
       "type": "node"
